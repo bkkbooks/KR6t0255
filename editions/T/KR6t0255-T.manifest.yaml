@@ -1,0 +1,154 @@
+canonical_identifier: bkk:krp/KR6t0255/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0255/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0255_001-T.yaml, hash: 'sha256:058a4ae2cf62951081443cb13e4080d56d4ee06bd069468992bbcb252a0caa3d'}
+  - {seq: 2, filename: KR6t0255_002-T.yaml, hash: 'sha256:caa09ad91e68ccaa20ef2a2a91a3e4c784c6f1c4da776ee1e0dc656712201aa6'}
+  - {seq: 3, filename: KR6t0255_003-T.yaml, hash: 'sha256:04b053fe5cd86840c68461d0e30fa2e2a61ebccc5dbcbfce22ed7d89bc87c54b'}
+  - {seq: 4, filename: KR6t0255_004-T.yaml, hash: 'sha256:724c329fe09b21f00880f69827ab5cf53291026cdd6b5a9e7e4d630eaa4052a9'}
+  - {seq: 5, filename: KR6t0255_005-T.yaml, hash: 'sha256:420b87789c6ba6cbbb7b9bfbb1674a3fdb7a396d5b958e1b65713140663c095a'}
+  - {seq: 6, filename: KR6t0255_006-T.yaml, hash: 'sha256:40551878da3542a392e5de344642dc488933b369d502eb8c53988420f8992d4c'}
+  - {seq: 7, filename: KR6t0255_007-T.yaml, hash: 'sha256:3850992ee34c149fa156b0a2505d6ea36eb2ac9f5bbeda8ff7fab318c55b4b46'}
+  - {seq: 8, filename: KR6t0255_008-T.yaml, hash: 'sha256:ed46f6f3eddeae724c81fd139c5b2fb346ecff75e9d90e04137840dd2f1d3ff4'}
+  - {seq: 9, filename: KR6t0255_009-T.yaml, hash: 'sha256:4c1a87c2531b6bb189f3fe51825324173cd5656ada11946713420d69603340ff'}
+  - {seq: 10, filename: KR6t0255_010-T.yaml, hash: 'sha256:df448147b4a20e6aa4fb51cbd8d170206483cbc322d223f80e29235f796d200a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0255_001-T.markers.yaml, hash: 'sha256:b29f3ac102cc9047a41bfd0491d5b2e5edc2206aabf34a27422b69b3d8eeeb78'}
+  - {seq: 2, role: markers, filename: assets/KR6t0255_002-T.markers.yaml, hash: 'sha256:5fb8d47be2d5a7aaae2a580ec9ed6bfd4fce68da2d2f66cc68052fa19e823c48'}
+  - {seq: 3, role: markers, filename: assets/KR6t0255_003-T.markers.yaml, hash: 'sha256:0145af1921e6c5184410969ff49f7196a96257c7683e84e7fae3f9cce0e1a790'}
+  - {seq: 4, role: markers, filename: assets/KR6t0255_004-T.markers.yaml, hash: 'sha256:bf90c195d82ddb15069697dd01f2dc21b706a04d44471976e1c3d14391395392'}
+  - {seq: 5, role: markers, filename: assets/KR6t0255_005-T.markers.yaml, hash: 'sha256:aeb4aed679b1092271f0c8e7161a157bca9a70435e1698c304ef1a16c23bc724'}
+  - {seq: 6, role: markers, filename: assets/KR6t0255_006-T.markers.yaml, hash: 'sha256:caf5ee3640a3c8f5a942f3798269b6634f7992a77a94a2a929dc278ecbae537d'}
+  - {seq: 7, role: markers, filename: assets/KR6t0255_007-T.markers.yaml, hash: 'sha256:e1cc7f80d3536363fb5d35dbc6f55ac3dd384f91680232aa91bc9359a4100b20'}
+  - {seq: 8, role: markers, filename: assets/KR6t0255_008-T.markers.yaml, hash: 'sha256:e00973d9f2dad304194da4e573e5b6fc3e439d059579ed771659394e26810c89'}
+  - {seq: 9, role: markers, filename: assets/KR6t0255_009-T.markers.yaml, hash: 'sha256:c8b4530a66038312078cfe1d3acdf6a5e4a282cc8fcc2bc33b32ed6cc1b5ecb1'}
+  - {seq: 10, role: markers, filename: assets/KR6t0255_010-T.markers.yaml, hash: 'sha256:84d77a5b29303332c073b57c97df5eebba27d53b932fffcc5565318163ba0b06'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10590
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9937
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 27566
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11880
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12754
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12400
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 22347
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15574
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 20208
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9110
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6t0255_T_010-0243a16.h.10
+    span:
+    - body
+    - 0
+    - 9110
+  label: 佛光國師語錄卷第十
+  type: section
+  level: 2
+metadata:
+  title: 佛光國師語録
+  identifiers:
+    krp: KR6t0255
+    canon: T
+    vol: '80'
+    'no': '2549'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0255.xml
+  edition:
+    short: T
+hash: sha256:e03a30922d919a9549cb52f0efe59a3b4520709d7462dc3baf3e1b82a5a7545b
